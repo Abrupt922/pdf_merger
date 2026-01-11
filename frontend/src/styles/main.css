@@ -1,0 +1,45 @@
+
+body {
+  background-color: red !important;
+}
+.carousel-img {
+  height: 10%;
+  width: 100%;
+  object-fit: cover;   /* prevents stretching */
+}
+:root{
+  /* Calming, trustworthy palette: teal primary + vibrant accent */
+  --primary:#0f766e; /* teal */
+  --accent:#7c3aed;  /* purple accent for CTAs */
+  --bg:#f7fafc;      /* very light background */
+  --card:#ffffff;
+  --text:#0f172a;
+  --muted:#6b7280;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(15,23,42,0.06);
+}
+body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial;margin:0;background:var(--bg);color:var(--text);-webkit-font-smoothing:antialiased} 
+
+/* Buttons */
+button{background:transparent;color:inherit;border:0;padding:0}
+.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.6rem 1rem;border-radius:9999px;border:1px solid transparent;cursor:pointer;transition:all .18s ease}
+.btn-primary{background:var(--accent);color:#fff;border-color:var(--accent);box-shadow:0 10px 30px rgba(124,58,237,0.12)}
+.btn-secondary{background:transparent;border:1px solid rgba(15,23,42,0.06);color:var(--text)}
+
+.navbar{display:flex;align-items:center;justify-content:space-between;padding:0.75rem 1rem;background:#f8fafc;border-bottom:1px solid #e6eef8}
+.nav-links{list-style:none;display:flex;gap:0.75rem;margin:0;padding:0}
+.nav-links a{color:inherit;text-decoration:none;padding:0.35rem 0.6rem;border-radius:6px}
+.nav-links a.active{background:var(--accent);color:white}
+.page{padding:1.5rem;width:100%;margin:0}
+.app-root{min-height:100vh;display:flex;flex-direction:column;box-sizing:border-box;width:100vw;margin-left:calc(50% - 50vw)}
+.app-content{flex:1;display:block;padding:1.25rem 1rem;width:100%}
+button{background:var(--accent);color:#fff;border:0;padding:0.5rem 0.8rem;border-radius:6px}
+
+/* Merge page styles */
+.merge-card{padding:1.25rem}
+.drop-area{border:2px dashed rgba(15,23,42,0.06);padding:28px;border-radius:10px;background:linear-gradient(180deg,rgba(255,255,255,0.6),rgba(255,255,255,0.45));display:flex;flex-direction:column;align-items:center;justify-content:center}
+.drop-area.dragover{background:linear-gradient(180deg,rgba(79,70,229,0.07),rgba(79,70,229,0.03));border-color:rgba(79,70,229,0.35)}
+.file-list{margin:0;padding:0;list-style:none}
+.file-item{border-radius:8px;border:1px solid rgba(15,23,42,0.04);margin-bottom:8px;padding:12px}
+.file-icon{opacity:0.9;vertical-align:middle}
+.merge-actions .btn{min-width:160px}
